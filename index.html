@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F172A">
+  <meta name="description" content="StudyFlow is a student planner prototype and a three-color palette study by Rushikesh Ghodke for the Cognifyz Technologies UI/UX Design Internship.">
+  <title>StudyFlow | Cognifyz Task 2 — Basic Color Palette</title>
+  <link rel="icon" href="assets/color-palette.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to project</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="StudyFlow project home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span>StudyFlow<span class="wordmark-sub">DESIGN CASE STUDY</span></span>
+    </a>
+    <p class="header-label">COGNIFYZ TECHNOLOGIES <span aria-hidden="true">/</span> UI/UX INTERNSHIP</p>
+  </header>
+
+  <main id="main-content">
+    <section class="intro-section" id="top" aria-labelledby="project-title">
+      <div class="intro-copy">
+        <p class="eyebrow">LEVEL 1 <span aria-hidden="true">·</span> TASK 2 — BASIC COLOR PALETTE</p>
+        <h1 id="project-title">A calmer way to<br><span>stay on track.</span></h1>
+        <p class="intro-lede">A focused daily planner concept for students balancing lectures, practice and big goals. Built around three purposeful colors that make the next step feel clear.</p>
+        <div class="project-meta" aria-label="Project details">
+          <div><span class="meta-label">PROJECT</span><strong>StudyFlow — Smart Student Planner</strong></div>
+          <div>
+            <span class="meta-label">DESIGNER</span>
+            <strong>Rushikesh Ghodke</strong>
+            <span class="developer-detail">B.Tech CSE (Artificial Intelligence) · IBM ICE Certification</span>
+            <span class="developer-detail">IICT, JNEC, MGM University, Chhatrapati Sambhajinagar</span>
+          </div>
+        </div>
+      </div>
+      <div class="intro-aside">
+        <span class="aside-index" aria-hidden="true">02</span>
+        <p>COLOR IS MORE THAN DECORATION.</p>
+        <p>It creates order, builds trust and helps students see progress at a glance.</p>
+      </div>
+    </section>
+
+    <section class="workspace-section" aria-label="StudyFlow application preview and design system">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE CONCEPT</p>
+          <h2>Plan the day. Make it count.</h2>
+        </div>
+        <p class="section-note">An interactive mobile-first preview<br>and the system behind its colors.</p>
+      </div>
+
+      <div class="workspace-grid">
+        <section class="phone-column" aria-labelledby="preview-title">
+          <div class="column-label"><span id="preview-title">LIVE APP PREVIEW</span><span class="live-dot" aria-hidden="true"></span></div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="app-topbar">
+                <a class="app-brand" href="#preview-title" aria-label="StudyFlow planner">
+                  <span class="app-brand-icon" aria-hidden="true">S</span>StudyFlow
+                </a>
+                <span class="avatar" aria-label="Student profile">R</span>
+              </div>
+
+              <div class="welcome-block">
+                <p class="date-label" id="today-date">YOUR STUDY DAY</p>
+                <h3>Good to see you,<br><span>Rushikesh</span> <span aria-hidden="true">✦</span></h3>
+                <p>Small steps add up. Let’s focus on today.</p>
+              </div>
+
+              <section class="progress-card" aria-labelledby="progress-heading">
+                <div>
+                  <p class="card-kicker">DAILY PROGRESS</p>
+                  <h4 id="progress-heading"><span id="progress-count">0 of 3</span> tasks done</h4>
+                  <p class="progress-message" id="progress-message">You’ve got this. Start with one task.</p>
+                </div>
+                <div class="progress-ring" id="progress-ring" role="progressbar" aria-label="Daily study progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                  <span id="progress-percent">0%</span>
+                </div>
+              </section>
+
+              <section class="tasks-section" aria-labelledby="tasks-heading">
+                <div class="tasks-heading">
+                  <div><p class="card-kicker">YOUR PLAN</p><h4 id="tasks-heading">Today’s tasks</h4></div>
+                  <span class="task-date-chip">TODAY</span>
+                </div>
+                <ul class="task-list" id="task-list" aria-label="Today's study tasks"></ul>
+
+                <form class="add-task-form" id="add-task-form">
+                  <label for="new-task">Add a study task</label>
+                  <div class="add-task-controls">
+                    <input id="new-task" name="task" type="text" maxlength="60" placeholder="e.g. Review lecture notes" required autocomplete="off">
+                    <button class="add-task-button" type="submit"><span aria-hidden="true">+</span><span class="visually-hidden">Add task</span></button>
+                  </div>
+                </form>
+                <p class="sr-only" id="planner-status" role="status" aria-live="polite"></p>
+                <p class="planner-note" id="storage-note">Your tasks stay on this device.</p>
+              </section>
+
+              <nav class="app-nav" aria-label="Planner navigation">
+                <a class="nav-item active" href="#tasks-heading" aria-current="page"><span aria-hidden="true">▦</span>Today</a>
+                <a class="nav-item" href="#palette-heading"><span aria-hidden="true">◷</span>Design notes</a>
+              </nav>
+            </div>
+          </div>
+          <p class="preview-caption">Try it: complete a task, add your own, or reload to see local saving in action.</p>
+        </section>
+
+        <div class="design-column">
+          <section class="palette-panel" aria-labelledby="palette-heading">
+            <div class="panel-heading">
+              <div><p class="eyebrow">01 / COLOR SYSTEM</p><h3 id="palette-heading">Three colors. One clear purpose.</h3></div>
+              <span class="panel-number" aria-hidden="true">3</span>
+            </div>
+            <p class="panel-intro">A deliberately small palette keeps the experience calm and consistent. Select any HEX value to copy it.</p>
+
+            <div class="palette-cards">
+              <article class="palette-card">
+                <div class="swatch swatch-blue" aria-label="Primary Blue swatch"></div>
+                <div class="swatch-info">
+                  <div class="swatch-title"><h4>Primary Blue</h4><span class="color-role">ACTION</span></div>
+                  <p>Confidence, focus and forward momentum.</p>
+                  <button class="copy-color" type="button" data-color="#2563EB" aria-label="Copy Primary Blue hex code #2563EB"><span>#2563EB</span><span class="copy-icon" aria-hidden="true">↗</span></button>
+                  <span class="rgb-value">RGB 37, 99, 235</span>
+                </div>
+              </article>
+              <article class="palette-card">
+                <div class="swatch swatch-navy" aria-label="Dark Navy swatch"></div>
+                <div class="swatch-info">
+                  <div class="swatch-title"><h4>Dark Navy</h4><span class="color-role">STRUCTURE</span></div>
+                  <p>Stability, concentration and strong hierarchy.</p>
+                  <button class="copy-color" type="button" data-color="#0F172A" aria-label="Copy Dark Navy hex code #0F172A"><span>#0F172A</span><span class="copy-icon" aria-hidden="true">↗</span></button>
+                  <span class="rgb-value">RGB 15, 23, 42</span>
+                </div>
+              </article>
+              <article class="palette-card">
+                <div class="swatch swatch-white" aria-label="Soft White swatch"></div>
+                <div class="swatch-info">
+                  <div class="swatch-title"><h4>Soft White</h4><span class="color-role">CANVAS</span></div>
+                  <p>Breathing room, clarity and reduced visual weight.</p>
+                  <button class="copy-color" type="button" data-color="#F8FAFC" aria-label="Copy Soft White hex code #F8FAFC"><span>#F8FAFC</span><span class="copy-icon" aria-hidden="true">↗</span></button>
+                  <span class="rgb-value">RGB 248, 250, 252</span>
+                </div>
+              </article>
+            </div>
+            <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+          </section>
+
+          <section class="contrast-panel" aria-labelledby="contrast-heading">
+            <div class="panel-heading compact-heading">
+              <div><p class="eyebrow">02 / ACCESSIBILITY</p><h3 id="contrast-heading">Contrast, calculated.</h3></div>
+              <span class="wcag-badge">WCAG 2.1 AA</span>
+            </div>
+            <p class="panel-intro">Ratios are calculated from the relative luminance of the exact hex colors above. AA normal text requires 4.5:1; large text requires 3:1.</p>
+            <div class="contrast-list" id="contrast-results" aria-live="polite">
+              <p class="contrast-loading">Calculating color contrast…</p>
+            </div>
+            <p class="contrast-caveat">These pair checks describe solid foreground/background colors only. Evaluate opacity-based text against its rendered surface; do not assume a tint preserves contrast.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles-section" aria-labelledby="principles-heading">
+      <div class="principles-intro">
+        <p class="eyebrow">THE DESIGN LOGIC</p>
+        <h2 id="principles-heading">A little structure<br>goes a long way.</h2>
+        <p>The same visual rules carry from the presentation into the small-screen planner: clear, calm and easy to scan.</p>
+      </div>
+      <div class="principles-grid">
+        <article class="principle-card">
+          <span class="principle-index">01</span><h3>Color with intention</h3>
+          <p>Blue is reserved for actions and progress. Navy anchors headings and high-priority text. Soft White gives content room to breathe. Tints are made only with opacity variations of those three colors.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-index">02</span><h3>Type that guides</h3>
+          <p>A system sans-serif stack feels familiar and reads well across devices. A 12px uppercase label sets context; 16px body copy stays comfortable; 28–48px headings establish the page’s key message.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-index">03</span><h3>Hierarchy by rhythm</h3>
+          <p>Large headings lead, concise supporting text follows, then controls and details. A consistent 8px spacing rhythm, generous section gaps and rounded cards make information easier to group.</p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-index">04</span><h3>Designed to adapt</h3>
+          <p>The layout shifts from a single-column mobile reading flow to a two-column project view on larger screens. The planner stays a compact phone preview, without forcing horizontal scrolling at narrow widths.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="type-specimen" aria-labelledby="type-heading">
+      <div>
+        <p class="eyebrow">03 / TYPOGRAPHY &amp; UI</p>
+        <h2 id="type-heading">Quiet details.<br>Confident clarity.</h2>
+      </div>
+      <div class="type-scale">
+        <div><span>DISPLAY / 48–64</span><strong>Make today matter.</strong></div>
+        <div><span>SECTION / 28–36</span><strong>Today’s tasks</strong></div>
+        <div><span>BODY / 16</span><p>Use a clear line length and comfortable spacing to make plans feel achievable.</p></div>
+        <div><span>LABEL / 12</span><small>DAILY PROGRESS · TASK COMPLETE</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span>StudyFlow</a>
+    <p>Designed by Rushikesh Ghodke | Student @ IICT, JNEC, MGM University, Chh-Sambhajinagar.</p>
+    <span class="footer-credit">COGNIFYZ TECHNOLOGIES · UI/UX DESIGN INTERNSHIP</span>
+  </footer>
+</body>
+</html>

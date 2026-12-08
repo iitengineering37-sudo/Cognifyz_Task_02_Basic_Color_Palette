@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="title description">
+  <title id="title">StudyFlow three-color palette</title>
+  <desc id="description">Three rounded swatches: Primary Blue #2563EB, Dark Navy #0F172A, and Soft White #F8FAFC.</desc>
+  <rect width="640" height="240" rx="24" fill="#F8FAFC"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="24" y="24" width="184" height="192" rx="16" fill="#2563EB"/>
+    <text x="44" y="162" fill="#F8FAFC" font-size="14" font-weight="700" letter-spacing="2">PRIMARY BLUE</text>
+    <text x="44" y="190" fill="#F8FAFC" font-size="18" font-weight="650">#2563EB</text>
+    <rect x="228" y="24" width="184" height="192" rx="16" fill="#0F172A"/>
+    <text x="248" y="162" fill="#F8FAFC" font-size="14" font-weight="700" letter-spacing="2">DARK NAVY</text>
+    <text x="248" y="190" fill="#F8FAFC" font-size="18" font-weight="650">#0F172A</text>
+    <rect x="432" y="24" width="184" height="192" rx="16" fill="#F8FAFC" stroke="#0F172A" stroke-opacity=".13"/>
+    <text x="452" y="162" fill="#0F172A" font-size="14" font-weight="700" letter-spacing="2">SOFT WHITE</text>
+    <text x="452" y="190" fill="#0F172A" font-size="18" font-weight="650">#F8FAFC</text>
+  </g>
+</svg>
